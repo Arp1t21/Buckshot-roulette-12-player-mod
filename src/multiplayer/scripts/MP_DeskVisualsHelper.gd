@@ -96,21 +96,18 @@ static func build_player_desk_zone(instance_root : Node3D, properties : Node, to
 	_make_box(root, Vector3(0.62, 0.010, 3.24), Vector3(10.01, y_pad, 0.0), mat_pad)
 	_make_box(root, Vector3(0.075, 0.013, 3.28), Vector3(10.32, y_line, 0.0), mat_border)
 
-	# Flat stencil label on the connecting bar so item ownership is unmistakable even from top-down Adrenaline view
-	var lbl := Label3D.new()
-	var is_ru := TranslationServer.get_locale() in ["RU", "UA"]
-	var raw_name := str(properties.user_name).replace("[BOT] ", "")
-	if is_local:
-		lbl.text = ("ВАШ СТОЛ" if is_ru else "YOUR DESK")
-	else:
+	# Flat stencil label on opponents' connecting bars so item ownership is clear from top-down Adrenaline view
+	if !is_local:
+		var lbl := Label3D.new()
+		var raw_name := str(properties.user_name).replace("[BOT] ", "")
 		lbl.text = raw_name.left(12).to_upper()
-	lbl.pixel_size = 0.0042
-	lbl.font_size = 64
-	lbl.modulate = accent.lightened(0.28)
-	lbl.outline_size = 8
-	lbl.outline_modulate = Color(0.02, 0.02, 0.02, 0.92)
-	if properties.state_manager != null && properties.state_manager.nametag != null && properties.state_manager.nametag.font != null:
-		lbl.font = properties.state_manager.nametag.font
-	lbl.position = Vector3(10.00, 0.132, 0.0)
-	lbl.rotation_degrees = Vector3(-90.0, 90.0, 0.0)
-	root.add_child(lbl)
+		lbl.pixel_size = 0.0042
+		lbl.font_size = 64
+		lbl.modulate = accent.lightened(0.28)
+		lbl.outline_size = 8
+		lbl.outline_modulate = Color(0.02, 0.02, 0.02, 0.92)
+		if properties.state_manager != null && properties.state_manager.nametag != null && properties.state_manager.nametag.font != null:
+			lbl.font = properties.state_manager.nametag.font
+		lbl.position = Vector3(10.00, 0.132, 0.0)
+		lbl.rotation_degrees = Vector3(-90.0, 90.0, 0.0)
+		root.add_child(lbl)

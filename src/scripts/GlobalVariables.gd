@@ -139,7 +139,7 @@ func _ready():
 	debug_round_index_to_end_game_at = 2
 	original_volume_linear_interaction = db_to_linear(AudioServer.get_bus_volume_db(3))
 	original_volume_linear_music = db_to_linear(AudioServer.get_bus_volume_db(1))
-	version_to_check = currentVersion_nr + "." + str(currentVersion_hotfix) + "+12P"
+	version_to_check = currentVersion_nr + "." + str(currentVersion_hotfix) + "+12P-v0.1"
 	print("running full version name: ", version_to_check)
 	if GlobalVariables.mp_debugging:
 		TranslationServer.set_locale("EN")
