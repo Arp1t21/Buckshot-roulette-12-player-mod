@@ -43,6 +43,26 @@
 
 ---
 
+## Screenshots
+
+| 12-Player Circular Arena & Per-Player Desk Zones | Shotgun Aiming + Opponent HP X-Ray Highlight |
+| :---: | :---: |
+| ![12-Player Arena](screenshots/03_12p_table_arena.png) | ![Shotgun Aim HP Highlight](screenshots/04_shotgun_aim_hp_xray.png) |
+
+| God's Contract (`GrabSpook` Reveal Animation) | 12-Shell Extended Loader Belt (6 Live + 6 Blank) |
+| :---: | :---: |
+| ![God's Contract Reveal](screenshots/05_god_contract_spook.png) | ![12-Shell Loader Belt](screenshots/06_12_shells_belt.png) |
+
+| 12-Player Lobby with AI Bots | New Multiplayer Settings (`CUSTOMIZE MATCH`) |
+| :---: | :---: |
+| ![12-Player Lobby](screenshots/01_lobby_12_players.png) | ![Match Customization Settings](screenshots/02_match_settings.png) |
+
+| Center-Table Ejected Shell Showcase & Status Badges |
+| :---: |
+| ![Center-Table Ejected Shell](screenshots/07_shell_ejection_showcase.png) |
+
+---
+
 ## Mod Description & Features
 
 This mod expands *Buckshot Roulette*'s 4-player multiplayer mode to support up to **12 players**, adds **AI bots**, raises the shotgun shell cap to **12**, introduces a brand-new **God's Contract** item, and adds several quality-of-life, visual, and rule-customization upgrades.
