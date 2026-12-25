@@ -4,7 +4,7 @@
 > **Mod Version: `v0.1` (Work in Progress)** — This mod is still unfinished, so bugs and rough edges may happen.
 >
 > **Bug Reports:** Telegram **[@nimbusoverhead](https://t.me/nimbusoverhead)**  
-> **Credits:** Made with **Gemini 4 Carbon**.
+> **Credits:** Made with AI.
 
 ---
 
